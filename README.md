@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/> 
 
-<!--
-**IATNAOD/IATNAOD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m [**Aleksey**](https://iatnaod.space/), a fullstack engineer based in Russia. I like working on complex backend projects and constantly improving them.
 
-Here are some ideas to get you started:
+**These days I’m focused on:**
+- Node.js, React, React-native
+- Learning advanced devOps skills
+- Developing my own open source projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+**Some stuff I built:**
+- [React Canvas Workbench](https://github.com/IATNAOD/react-canvas-workbench) - a library that provides extensive and simple functionality for interacting with canvas out of the box.
+- [Node Canvas Workbench](https://github.com/IATNAOD/node-canvas-workbench) - it's like React Canvas Workbench, but for node.js.
+- [Telegram Utils Bot](https://github.com/IATNAOD/telegram-utils-bot) - a Telegram bot that simplifies the development of other bots and also provides some auxiliary functions for regular users. 
